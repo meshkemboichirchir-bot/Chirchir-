@@ -1,0 +1,6 @@
+{
+  "name": "Creative Empire",
+  "description": "Portfolio and business management platform for Creative Empire Studios featuring public showcase, rate card, client portfolio, and admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

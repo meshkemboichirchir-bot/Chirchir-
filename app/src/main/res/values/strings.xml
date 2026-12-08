@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Creative Empire</string>
+    <string name="studio_full_name">CREATIVE EMPIRE STUDIOS</string>
+    <string name="studio_tagline">Graphic Design • Branding • Creative Media</string>
+    <string name="cta_hire_me">Hire Me</string>
+    <string name="cta_explore_portfolio">Explore My Portfolio</string>
+    <string name="admin_gate_title">Studio Admin Access</string>
+    <string name="error_invalid_passcode">Incorrect passcode. Please try again.</string>
+</resources>
